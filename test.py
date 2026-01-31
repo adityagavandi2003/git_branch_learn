@@ -5,7 +5,7 @@ class NEWTEST:
     def __init__(self, a: int) -> None:
         self.a = a
         if self.a == self.b:
-            print("Okk")
+            print("YOU GUESS RIGHT NUMBER.")
 
     def __repr__(self) -> str:
         return f"NEWTEST(a={self.a})"
